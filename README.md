@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Backend Software Engineer · Barueri, SP · E-commerce, Pedidos &amp; Filas Assíncronas</em>
+  <em>Backend Software Engineer · Barueri, SP · E-commerce &amp; Async Queues</em>
 </p>
 
 <p align="center">
