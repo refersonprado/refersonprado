@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/header.png" alt="Referson Prado — Software Developer · E-commerce & Web Systems" width="100%" />
+  <img src="assets/header.png" alt="Referson Prado — Backend Software Engineer · Java, PHP, Magento 2, RabbitMQ, AWS" width="100%" />
 </p>
 
 <p align="center">
-  <em>Desenvolvedor de Software · Barueri, SP · E-commerce &amp; Sistemas Web</em>
+  <em>Backend Software Engineer · Barueri, SP · E-commerce, Pedidos &amp; Filas Assíncronas</em>
 </p>
 
 <p align="center">
-  <code>PHP</code> • <code>Magento 2</code> • <code>Laravel</code> • <code>Java</code> • <code>Spring</code><br/>
-  <code>JavaScript</code> • <code>React</code> • <code>AWS</code> • <code>Firebase</code> • <code>Git</code>
+  <code>Java</code> • <code>Spring Boot</code> • <code>PHP</code> • <code>Magento 2</code> • <code>RabbitMQ</code><br/>
+  <code>MySQL</code> • <code>Redis</code> • <code>Docker</code> • <code>AWS</code> • <code>GraphQL</code> • <code>REST APIs</code>
 </p>
 
 <p align="center">
@@ -19,16 +19,48 @@
 
 ---
 
-### 🧠 Sobre mim
+### `01.` Spec do engenheiro
 
-- 💻 Desenvolvedor de software desde **2023**, construindo e evoluindo **e-commerces** e **sistemas web** que impactam lojas em todo o Brasil.
-- ⚙️ No dia a dia trabalho com **PHP**, **Magento 2**, **Laravel**, **JavaScript** e **React** — sempre buscando código simples, bem estruturado e sustentável.
-- 🚀 Nas horas vagas desenvolvo projetos pessoais para testar novas arquiteturas, PWAs e ferramentas em nuvem (**AWS** e **Firebase**).
+```yaml
+role:       Backend Software Engineer
+since:      2023
+location:   Barueri - SP, Brazil
+focus:
+  - e-commerce de alto volume (Magento 2 / PHP)
+  - sistemas de pedidos e pagamentos
+  - integrações e processamento assíncrono (RabbitMQ)
+  - APIs REST & GraphQL com foco em confiabilidade
+stack:
+  core:     [Java, Spring Boot, PHP, Magento 2]
+  async:    [RabbitMQ, Redis]
+  data:     [MySQL]
+  infra:    [Docker, AWS]
+```
 
-### 🛠️ Projetos
+### `02.` Arquitetura que eu vivo no dia a dia
 
-- [**order-custom-code**](https://github.com/refersonprado/order-custom-code): módulo para **Magento 2** em PHP que gera códigos identificadores personalizados para pedidos (`{Prefixo}-{AnoMês}-{IncrementId}-{QuantidadeTotal}`), com configuração no Admin, exibição no checkout/grid/detalhes, API e comando CLI retroativo.
+- **E-commerce em escala:** módulos customizados e integrações críticas em **Magento 2 / PHP**, cuidando de performance, checkout e estabilidade em operação real.
+- **Pedidos & pagamentos:** modelagem de fluxos sensíveis a estado, consistência de dados e rastreabilidade ponta a ponta.
+- **Desacoplamento com filas:** processamento assíncrono com **RabbitMQ**, retries e isolamento de falhas para que integrações externas não travem o fluxo principal do usuário.
+- **Ecossistema Java:** construção de serviços e APIs com **Java & Spring Boot**, containerizados com **Docker** e apoiados em **MySQL**, **Redis** e **AWS**.
+
+### `03.` Fluxo assíncrono de referência
+
+```mermaid
+flowchart LR
+    C[Checkout / API] -->|REST · GraphQL| S[Order Service]
+    S --> Q{{RabbitMQ}}
+    S --> R[(Redis Cache)]
+    Q --> P[Payment Worker]
+    Q --> I[Integration Worker]
+    P --> DB[(MySQL)]
+    I --> DB
+```
+
+### `04.` Projeto público
+
+- [**order-custom-code**](https://github.com/refersonprado/order-custom-code) — módulo para **Magento 2** em PHP que gera automaticamente códigos identificadores personalizados para pedidos (`{Prefixo}-{AnoMês}-{IncrementId}-{QuantidadeTotal}`), com configuração no Admin, exibição no checkout/grid/detalhes, suporte a API e comando CLI retroativo.
 
 <p align="center">
-  <em>Estudando, construindo e evoluindo um commit por vez.</em> ☕
+  <em>Desenhando sistemas simples o suficiente para entender e resilientes o suficiente para dormir tranquilo.</em> ☕
 </p>
