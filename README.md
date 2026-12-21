@@ -29,7 +29,7 @@
 
 ### 🛠️ Projetos
 
-- [**order-custom-code**](https://github.com/refersonprado/order-custom-code): módulo para **Magento 2** em PHP que gera códigos identificadores personalizados para pedidos (`{Prefixo}-{AnoMês}-{IncrementId}-{QuantidadeTotal}`), com configuração no Admin, exibição no checkout/grid/detalhes, API e comando CLI retroativo.
+- [**magento2-order-custom-code**](https://github.com/refersonprado/magento2-order-custom-code): módulo para **Magento 2** em PHP que gera códigos identificadores personalizados para pedidos (`{Prefixo}-{AnoMês}-{IncrementId}-{QuantidadeTotal}`), com configuração no Admin, exibição no checkout/grid/detalhes, API e comando CLI retroativo.
 
 <p align="center">
   <em>Sistemas simples para entender, resilientes para dormir tranquilo.</em> ☕
