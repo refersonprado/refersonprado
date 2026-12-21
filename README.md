@@ -25,7 +25,6 @@
   - **Certisign**: maior rede de certificação digital do Brasil — **30 anos** de mercado e **1.800+ locais de atendimento** no país.
   - **Minelab**: líder global em detecção de metais (**35+ anos**), divisão do grupo **Codan (ASX:CDA)** com presença em **150+ países**.
 - 🔁 No dia a dia trabalho com **PHP / Magento 2**, **Java / Spring Boot**, **RabbitMQ**, **MySQL**, **Redis**, **Docker**, **AWS** e APIs **REST / GraphQL**.
-- 🎯 Foco em código simples, integrações resilientes e sistemas estáveis em produção.
 
 ### 🛠️ Projetos
 
