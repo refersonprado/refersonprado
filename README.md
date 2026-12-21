@@ -1,49 +1,34 @@
-# Referson Prado
+<p align="center">
+  <img src="assets/header.png" alt="Referson Prado — Software Developer · E-commerce & Web Systems" width="100%" />
+</p>
 
-Desenvolvedor de Software com foco em **e-commerce** e **aplicações web**, atuando desde 2023 na construção e evolução de plataformas que atendem lojas em todo o Brasil. Trabalho no dia a dia com **PHP, Magento 2, Laravel, JavaScript e React**, além de desenvolver projetos pessoais para explorar novas arquiteturas e ferramentas.
+<p align="center">
+  <em>Desenvolvedor de Software · Barueri, SP · E-commerce &amp; Sistemas Web</em>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=30C5FF)](https://www.linkedin.com/in/refer/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=30C5FF)](https://referson.com.br)
-[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=30C5FF)](https://www.instagram.com/refersonprado/)
-[![Gmail](https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=30C5FF)](mailto:prado.referson@gmail.com)
+<p align="center">
+  <code>PHP</code> • <code>Magento 2</code> • <code>Laravel</code> • <code>Java</code> • <code>Spring</code><br/>
+  <code>JavaScript</code> • <code>React</code> • <code>AWS</code> • <code>Firebase</code> • <code>Git</code>
+</p>
 
----
-
-### Tecnologias & Ferramentas
-
-**Backend & E-commerce**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Magento 2](https://img.shields.io/badge/Magento%202-EE672F?style=for-the-badge&logo=magento&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-**Frontend & Cloud**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/refer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/refersonprado/"><img src="https://img.shields.io/badge/Instagram-C23B5E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:prado.referson@gmail.com"><img src="https://img.shields.io/badge/prado.referson@gmail.com-1B2632?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-### Projeto Público em Destaque
+### 🧠 Sobre mim
 
-- **[order-custom-code](https://github.com/refersonprado/order-custom-code)** — Módulo para **Magento 2** em PHP que gera códigos identificadores personalizados (`{Prefixo}-{AnoMês}-{IncrementId}-{QuantidadeTotal}`) para pedidos, com suporte a configuração no Admin, exibição no checkout/grid/detalhes do pedido, API e comando CLI retroativo.
+- 💻 Desenvolvedor de software desde **2023**, construindo e evoluindo **e-commerces** e **sistemas web** que impactam lojas em todo o Brasil.
+- ⚙️ No dia a dia trabalho com **PHP**, **Magento 2**, **Laravel**, **JavaScript** e **React** — sempre buscando código simples, bem estruturado e sustentável.
+- 🚀 Nas horas vagas desenvolvo projetos pessoais para testar novas arquiteturas, PWAs e ferramentas em nuvem (**AWS** e **Firebase**).
 
----
+### 🛠️ Projetos
 
-### Estatísticas no GitHub
+- [**order-custom-code**](https://github.com/refersonprado/order-custom-code): módulo para **Magento 2** em PHP que gera códigos identificadores personalizados para pedidos (`{Prefixo}-{AnoMês}-{IncrementId}-{QuantidadeTotal}`), com configuração no Admin, exibição no checkout/grid/detalhes, API e comando CLI retroativo.
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=refersonprado&show_icons=true&count_private=true&hide=issues&bg_color=0D1117&title_color=30C5FF&text_color=C9D1D9&icon_color=30C5FF&border_color=30C5FF&border_radius=6" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=refersonprado&layout=compact&bg_color=0D1117&title_color=30C5FF&text_color=C9D1D9&border_color=30C5FF&border_radius=6" alt="Top Languages" />
-</div>
+<p align="center">
+  <em>Estudando, construindo e evoluindo um commit por vez.</em> ☕
+</p>
